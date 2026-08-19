@@ -68,4 +68,3 @@ To remove it:
 ## License
 
 Released under the [MIT License](LICENSE). Autodesk and Navisworks are trademarks of Autodesk, Inc. This project is independently developed and is not affiliated with or endorsed by Autodesk.
-
